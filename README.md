@@ -35,7 +35,6 @@ Cara Menjalankan Program
 1. Pastikan Python sudah terinstall di komputer.  
 2. Clone repositori:
 ```bash
-git clone https://github.com/adriansyahmukti-svg/labpy2.git
 
 cara upload folder ke github
 1. membuat repository baru
@@ -43,4 +42,5 @@ cara upload folder ke github
 3.Inisialisasi Git: git init
 4.tambahkan semua file
 5.upload ke github
+
 
